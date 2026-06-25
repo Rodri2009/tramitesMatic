@@ -1,0 +1,16 @@
+{
+  "name": "automatizaciones-de-tramites",
+  "version": "0.1.0",
+  "description": "Prueba de login automatizado con Puppeteer para rrhh.agpsau.gob.ar",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "puppeteer": "^23.8.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}
