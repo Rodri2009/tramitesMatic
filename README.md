@@ -1,6 +1,9 @@
 # Automatizaciones de Tramites
 
-Proyecto de automatización con Puppeteer para https://rrhh.agpsau.gob.ar.
+Proyecto de automatización con Puppeteer para gestionar trámites en general
+por ejemplo:
+1) pedido de reintegro de plan salud
+
 
 ## Uso
 
